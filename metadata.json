@@ -1,0 +1,6 @@
+{
+  "name": "Swasthya Connect - Karnataka Public Healthcare & Hospital Grievance Platform",
+  "description": "Citizen-centric public healthcare access and hospital grievance reporting platform for Karnataka government hospitals, doctor OPD schedules, verified blood banks, and complaint tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
